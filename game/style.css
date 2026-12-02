@@ -1,0 +1,31 @@
+/* Ember Circuit GP — page chrome around the canvas. The game itself is drawn
+   entirely on the canvas; this file only frames it on the page. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #101418;
+  color: #e8edf2;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px;
+  box-sizing: border-box;
+}
+#game-canvas {
+  width: min(1280px, 100%);
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+  background: #2e5d33;
+}
+#fallback-note {
+  margin: 0;
+  font-size: 13px;
+  color: #9fb0c0;
+}
